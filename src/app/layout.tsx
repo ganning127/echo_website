@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     default: "Early Cardiovascular Health Outreach (ECHO)",
   },
   description:
-    "Welcome to ECHOVILLE — the land inside your body! ECHO helps kids learn heart-healthy habits through mindfulness, movement, nutrition, and rest.",
+    "Welcome to ECHOVILLE — the land inside your body! ECHO helps kids learn heart-healthy habits through mindfulness, nutrition, movement, and rest.",
 };
 
 export default function RootLayout({
