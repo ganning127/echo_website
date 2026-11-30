@@ -73,5 +73,11 @@ export const calendarPages: CalendarPage[] = [
     title: "November 2026",
     preview: "/calendar/november-2026/preview.png",
     pdf: "/calendar/november-2026/ECHO_Calendar_Nov.pdf"
+  },
+  {
+    slug: "december-2026",
+    title: "December 2026",
+    preview: "/calendar/december-2026/preview.png",
+    pdf: "/calendar/december-2026/ECHO_Calendar_December_2026.pdf"
   }
 ];
