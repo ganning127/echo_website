@@ -94,11 +94,10 @@ export default function PostcardBuilder() {
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 text-center text-[#0d2f6b]">
-      <h1 className="text-4xl font-black uppercase">Fill out a card, fill up our hearts!</h1>
+      <h1 className="text-4xl font-black uppercase">1. Pick your postcard style</h1>
 
       {/* 1. Style */}
       <section aria-labelledby="s1" className="mt-10">
-        <h2 id="s1" className="text-2xl font-black uppercase">1. Pick your postcard style</h2>
         <div role="radiogroup" aria-label="Postcard style" className="mt-4 grid gap-4 sm:grid-cols-2">
           {([["blank", "Ready to write?", "Use the Blank Postcard option to fill out a letter with an original message.", "Use blank postcard"],
              ["template", "Need some inspiration?", "Use the Fill In The Blank Postcard template to fill out a letter.", "Use postcard template"]] as const).map(
@@ -107,6 +106,8 @@ export default function PostcardBuilder() {
                 className={`rounded-lg bg-white p-5 ${style === id ? "ring-2 ring-yellow-400" : ""}`}>
                 <strong className="block">{title}</strong>
                 <span className="block text-sm">{desc}</span>
+                
+              <img src={id === "blank" ? "/postcard/Blank_card_preview.png" : "/postcard/fill_in_the_blanks_card_preview.png"} className="mx-auto block my-5" alt="postcard preview based on style" width={220} height={220} />
                 <span className="mt-3 inline-block rounded-full bg-yellow-300 px-4 py-1 text-sm font-bold">
                   {style === id ? "✔ " : ""}{cta}
                 </span>
@@ -118,14 +119,14 @@ export default function PostcardBuilder() {
 
       {/* 2. Stamp */}
       <section aria-labelledby="s2" className="mt-10">
-        <h2 id="s2" className="text-2xl font-black uppercase">2. Pick your stamp</h2>
+        <h1 id="s2" className="text-4xl font-black uppercase">2. Pick your stamp</h1>
         <div role="radiogroup" aria-label="Stamp" className="mt-4 flex flex-wrap justify-center gap-6">
           {STAMPS.map((s, i) => (
             <button key={s} type="button" role="radio" aria-checked={stamp === s} aria-label={`Stamp ${i + 1}`}
               onClick={() => setStamp(s)}
-              className={`rounded bg-white p-2 shadow ${stamp === s ? "ring-4 ring-[#1a6fd1]" : ""}`}>
+              className={`rounded p-2 ${stamp === s ? "ring-4 ring-[#1a6fd1]" : ""}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/postcard/${s}.png`} alt="" width={96} height={96} />
+              <img src={`/postcard/${s}.png`} alt="" width={120} height={120} />
             </button>
           ))}
         </div>
@@ -133,7 +134,7 @@ export default function PostcardBuilder() {
 
       {/* 3. Message */}
       <section aria-labelledby="s3" className="mt-10">
-        <h2 id="s3" className="text-2xl font-black uppercase">3. Write your message</h2>
+        <h1 id="s3" className="text-4xl font-black uppercase">3. Write your message</h1>
         <div className="relative mx-auto mt-4 border-[14px] border-[#1a6fd1] bg-white p-6 text-left leading-[2.6rem] sm:p-10">
           {/* Honeypot: hidden from people and assistive tech */}
           <input tabIndex={-1} autoComplete="off" aria-hidden="true" value={honeypot} onChange={(e) => setHoneypot(e.target.value)}
