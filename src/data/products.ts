@@ -16,8 +16,8 @@ export const products: Product[] = [
   {
     slug: "echo-and-friends-2027-wall-calendar",
     name: "Echo and Friends 2027 Wall Calendar",
-    shortDescription: "The Echo and Friends 2027 calendar is an 8.5”x8.5” sized wall calendar.",
-    description: "The Echo and Friends 2027 calendar is an 8.5”x8.5” sized wall calendar. It is fully illustrated with cute, colorful, chibi-style Echo and Friends characters. Featured in the calendar are important, well-known events and holidays, as well as lesser-known, heart-healthy dates that we have hand-picked to highlight and celebrate.",
+    shortDescription: "The Echo and Friends 2027 calendar is an 8”x8” sized wall calendar.",
+    description: "The Echo and Friends 2027 calendar is an 8”x8” sized wall calendar. It is fully illustrated with cute, colorful, chibi-style Echo and Friends characters. Featured in the calendar are important, well-known events and holidays, as well as lesser-known, heart-healthy dates that we have hand-picked to highlight and celebrate.",
     image: "/calendar/2027-product/2027-Calendar-Merch-ECHO.png",
     imageAlt: "ECHO 2027 Calendar",
   },
