@@ -11,7 +11,7 @@ export function PaintAndNourishRegistration() {
       >
         <div
           data-zeffy-embed
-          data-form-url="/embed/ticketing/mindwell-creations-paint-and-nourish"
+          data-form-url="/embed/ticketing/paint-and-nourish-echos-luminous-night"
           style={{ width: "100%", maxWidth: "none" }}
         />
       </div>

@@ -32,6 +32,7 @@ function getBorderColorByMonth(dateStr: string): string {
     8: "border-[#bb753e]",
     9: "border-[#7d438c]",
     10: "border-[#82885a]",
+    11: "border-[#DB4A54]",
   };
   return colors[month] ?? "border-purple-200"; // fallback for months 6–11
 }

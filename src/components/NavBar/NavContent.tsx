@@ -5,7 +5,9 @@ export const NAV_CONTENT = [
     children: [
       { title: "Mission", href: "/about?tab=mission" },
 
+      { title: "Shop", href: "/shop" },
       { title: "Newsletter", href: "/about?tab=newsletter" },
+      
     ],
   },
   {
