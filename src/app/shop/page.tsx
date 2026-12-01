@@ -45,7 +45,7 @@ export default function shop() {
 
   const intro = (
     <>
-      <h1 className="text-5xl mb-5">ECHO and Friends Shop</h1>
+      <h1 className="text-5xl mb-5 md:pt-0 pt-20">ECHO and Friends Shop</h1>
   
 
       <p className="text-xl">

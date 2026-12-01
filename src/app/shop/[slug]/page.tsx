@@ -32,7 +32,7 @@ export default async function ProductPage({ params }: Props) {
     <div className="bg-[#f0f8ff] min-h-screen">
       <NavBar />
 
-      <div className="mx-auto max-w-6xl px-4 lg:pt-36 pt-0">
+      <div className="mx-auto max-w-6xl px-4 lg:pt-36 pt-10">
         <Link href="/shop" className="underline">
           ← Back to all merchandise
         </Link>
