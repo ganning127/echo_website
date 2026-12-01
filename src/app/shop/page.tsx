@@ -55,7 +55,7 @@ export default function shop() {
       </p>
 <br></br>
       <p className="text-xl"><strong>Have an idea for merchandise you want to see ECHO on?</strong> Let us know
-          your thoughts by emailing us at <a className="text-blue-500 hover:underline">info@edecho.org</a>.</p>
+          your thoughts by emailing us at <a className="text-blue-500 hover:underline" href="mailto:info@edecho.org">info@edecho.org</a>.</p>
     </>
   );
 
