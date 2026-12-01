@@ -33,12 +33,14 @@ export default async function ProductPage({ params }: Props) {
       <NavBar />
 
       <div className="mx-auto max-w-6xl px-4 lg:pt-36 pt-0">
-        <Link href="/merch" className="underline">
+        <Link href="/shop" className="underline">
           ← Back to all merchandise
         </Link>
         <h1 className="text-5xl mt-4">{product.name}</h1>
         {product.price && <p className="text-2xl mt-2">{product.price}</p>}
         <p className="text-xl mt-4">{product.description}</p>
+        <br></br>
+        <p>IMPORTANT: You do NOT have to donate extra to Zeffy. After choosing your donation amount, the form adds a 17% tip to support Zeffy by default. To remove it, simply select the dropdown, choose “Other,” and enter $0.</p>
       </div>
 
       <div className="grid grid-cols-2 mx-auto max-w-6xl">
