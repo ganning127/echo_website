@@ -50,11 +50,11 @@ export default function shop() {
 
       <p className="text-xl">
         We will be filling up this store with lots of uniquely ECHO themed
-        goodies. Keep checking back to see what new shopandise we have
+        goodies. Keep checking back to see what new merchandise we have
         available!
       </p>
 <br></br>
-      <p className="text-xl"><strong>Have an idea for shopandise you want to see ECHO on?</strong> Let us know
+      <p className="text-xl"><strong>Have an idea for merchandise you want to see ECHO on?</strong> Let us know
           your thoughts by emailing us at <a className="text-blue-500 hover:underline">info@edecho.org</a>.</p>
     </>
   );
@@ -73,7 +73,7 @@ export default function shop() {
                 {intro}</div>
               <ul>
                 <li>
-                  <h3 className="text-3xl mb-4">Explore shopandise ↓</h3>
+                  <h3 className="text-3xl mb-4">Explore merchandise ↓</h3>
                   <ProductCard product={products[0]} />
                 </li>
               </ul>
