@@ -276,7 +276,7 @@ const TEAM_MEMBERS = [
     icon: "/people/icons/lily.png",
   },
   {
-    name: "Ronit Ben-Joseph",
+    name: "Ro Joseph",
     role: "Narrative Designer / Writer",
     image: "/people/ro.jpg",
     icon: "/people/icons/ronit.png",
