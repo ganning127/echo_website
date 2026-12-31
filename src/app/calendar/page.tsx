@@ -7,12 +7,12 @@ import { Button } from "@/components/ui/button";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "2026 ECHO and Friends Calendar",
+  title: "2027 ECHO and Friends Calendar",
   description:
-    "Print out the monthly calendars and use the extra space to add your own heart-healthy reminders. Come back each month to build your own, original 2026 ECHO and Friends Calendar.",
+    "Print out the monthly calendars and use the extra space to add your own heart-healthy reminders. Come back each month to build your own, original 2027 ECHO and Friends Calendar.",
   keywords: [
     "ECHO calendar",
-    "2026 calendar",
+    "2027 calendar",
     "holidays",
   ],
 };
@@ -25,12 +25,12 @@ export default function Calendar() {
       <Container className="bg-[#dbecf1]">
         <div className="text-center pb-10 lg:pt-24 pt-0">
           <h1 className="text-[8vw] sm:text-[4vw] font-heading mb-1">
-            2026 ECHO and Friends Calendar
+            2027 ECHO and Friends Calendar
           </h1>
           <p className="max-w-3xl mx-auto text-lg">
             Print out the monthly calendars and use the extra space to add your
             own heart-healthy reminders. Come back each month to build your own,
-            original 2026 ECHO and Friends Calendar.
+            original 2027 ECHO and Friends Calendar.
           </p>
         </div>
 
